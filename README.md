@@ -1,4 +1,16 @@
+<div align="center">
+
+<sub>ADLLMRRC / RETRO GAMING / E-COMMERCE</sub>
+
 # Geek Store
+
+**A retro gaming storefront combining product discovery, cart and wishlist management, and Stripe checkout.**
+
+`JavaScript · Stripe · Node.js`
+
+</div>
+
+---
 
 A cleaned-up retro gaming storefront with:
 
